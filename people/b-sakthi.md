@@ -3,7 +3,7 @@ github: b-Sakthi
 name: Sakthi B
 headline: Full-Stack Developer | Python Backend | DevOps & Cloud
 availability: open-to-offers
-open_to: internship, full-time
+open_to: full-time, part-time
 work_mode: remote
 location: Bengaluru, India
 timezone: UTC+5:30
